@@ -381,12 +381,8 @@ section[id] {
 
 
 /* =============================================
-   PROBLEMA — fumetto a vignette
+   FUMETTO A VIGNETTE (dentro la sezione metodo)
    ============================================= */
-.problema {
-  padding: 2.5rem 0 2rem;
-}
-
 .strip {
   display: flex;
   gap: 1rem;
@@ -405,6 +401,14 @@ section[id] {
 .strip__panel {
   flex: 0 0 86%;
   scroll-snap-align: center;
+  border: var(--border);
+  border-radius: 8px;
+  box-shadow: var(--shadow-small);
+  overflow: hidden;
+}
+
+.strip__panel img {
+  width: 100%;
 }
 
 .strip__hint {
@@ -420,7 +424,6 @@ section[id] {
    ============================================= */
 .servizi {
   background-color: var(--sea-soft);
-  border-top: var(--border);
   border-bottom: var(--border);
   padding: var(--section-padding);
 }
@@ -494,6 +497,15 @@ section[id] {
   padding: var(--section-padding);
 }
 
+.metodo__inner {
+  display: grid;
+  gap: 2rem;
+}
+
+.metodo__side .zone {
+  margin-top: 2rem;
+}
+
 .metodo__grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -537,9 +549,7 @@ section[id] {
 }
 
 .chi-sono__inner {
-  display: grid;
-  gap: 2rem;
-  align-items: start;
+  max-width: 860px;
 }
 
 .chi-sono__content .section-title {
@@ -855,43 +865,42 @@ section[id] {
     border-top: var(--border);
   }
 
-  .strip {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 1.5rem;
-    max-width: 1000px;
-    margin: 0 auto;
-    padding: 0;
-    overflow: visible;
+  .metodo__inner {
+    grid-template-columns: 360px minmax(0, 1fr);
+    gap: 4rem;
+    align-items: center;
   }
 
-  .strip__panel:nth-child(1) { rotate: -0.8deg; }
-  .strip__panel:nth-child(2) { rotate: 0.6deg; }
-  .strip__panel:nth-child(3) { rotate: 0.5deg; }
-  .strip__panel:nth-child(4) { rotate: -0.7deg; }
+  .strip {
+    flex-direction: column;
+    gap: 9px;
+    margin: 0;
+    padding: 11px;
+    overflow: visible;
+    background-color: var(--ink);
+    border-radius: 6px;
+    box-shadow: 8px 8px 0 rgba(38, 41, 46, 0.18);
+    rotate: -2.5deg;
+  }
 
   .strip__panel {
-    transition: rotate var(--transition), scale var(--transition);
-  }
-
-  .strip__panel:hover {
-    rotate: 0deg;
-    scale: 1.02;
+    flex: none;
+    border: none;
+    border-radius: 2px;
+    box-shadow: none;
   }
 
   .strip__hint {
     display: none;
   }
 
-  .metodo__grid {
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 1.5rem;
+  .metodo__side .section-title {
+    margin-bottom: 1.5rem;
   }
 
-  .chi-sono__inner {
-    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
-    gap: 3rem;
-    align-items: center;
+  .metodo__side .zone {
+    max-width: 520px;
+    margin: 2.25rem auto 0;
   }
 
   .dock__place {

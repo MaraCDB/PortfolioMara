@@ -91,34 +91,6 @@
     </section>
 
     <!-- ============================================
-         SEZIONE PROBLEMA (fumetto in 4 vignette)
-    ============================================= -->
-    <section class="problema" id="problema" aria-labelledby="problema-title">
-      <div class="container">
-        <h2 class="visually-hidden" id="problema-title">Il digitale può sembrare complicato. Spesso non lo è.</h2>
-        <ol class="strip">
-          <li class="strip__panel panel">
-            <img src="img/vignetta-1.webp" width="642" height="345" loading="lazy"
-              alt="Vignetta 1: un uomo si tiene la testa tra le mani davanti a tanti monitor pieni di codice. «Il digitale può sembrare complicato.»">
-          </li>
-          <li class="strip__panel panel">
-            <img src="img/vignetta-2.webp" width="642" height="345" loading="lazy"
-              alt="Vignetta 2: Mara gli mostra uno schema semplice su un tablet. «Spesso non lo è.»">
-          </li>
-          <li class="strip__panel panel">
-            <img src="img/vignetta-3.webp" width="642" height="345" loading="lazy"
-              alt="Vignetta 3: Mara spiega il processo sul tablet mentre lui prende appunti sorridendo. «Serve solo qualcuno che lo spieghi con chiarezza.»">
-          </li>
-          <li class="strip__panel panel">
-            <img src="img/vignetta-4.webp" width="642" height="345" loading="lazy"
-              alt="Vignetta 4: lui lavora al portatile da solo e alza il pollice, Mara lo guarda soddisfatta. «Con la giusta guida, tutto è più semplice!»">
-          </li>
-        </ol>
-        <p class="strip__hint" aria-hidden="true">Scorri le vignette &rarr;</p>
-      </div>
-    </section>
-
-    <!-- ============================================
          SERVIZI
     ============================================= -->
     <section class="servizi" id="servizi">
@@ -189,10 +161,34 @@
     </section>
 
     <!-- ============================================
-         METODO DI LAVORO
+         METODO DI LAVORO + FUMETTO + ZONE SERVITE
     ============================================= -->
     <section class="metodo" id="metodo">
-      <div class="container">
+      <div class="container metodo__inner">
+
+        <div class="strip-wrap">
+          <ol class="strip" aria-label="Fumetto: il digitale può sembrare complicato, spesso non lo è">
+            <li class="strip__panel">
+              <img src="img/vignetta-1.webp" width="642" height="345" loading="lazy"
+                alt="Vignetta 1: un uomo si tiene la testa tra le mani davanti a tanti monitor pieni di codice. «Il digitale può sembrare complicato.»">
+            </li>
+            <li class="strip__panel">
+              <img src="img/vignetta-2.webp" width="642" height="345" loading="lazy"
+                alt="Vignetta 2: Mara gli mostra uno schema semplice su un tablet. «Spesso non lo è.»">
+            </li>
+            <li class="strip__panel">
+              <img src="img/vignetta-3.webp" width="642" height="345" loading="lazy"
+                alt="Vignetta 3: Mara spiega il processo sul tablet mentre lui prende appunti sorridendo. «Serve solo qualcuno che lo spieghi con chiarezza.»">
+            </li>
+            <li class="strip__panel">
+              <img src="img/vignetta-4.webp" width="642" height="345" loading="lazy"
+                alt="Vignetta 4: lui lavora al portatile da solo e alza il pollice, Mara lo guarda soddisfatta. «Con la giusta guida, tutto è più semplice!»">
+            </li>
+          </ol>
+          <p class="strip__hint" aria-hidden="true">Scorri le vignette &rarr;</p>
+        </div>
+
+        <div class="metodo__side">
         <h2 class="section-title"><span>Come lavoro</span></h2>
         <ol class="metodo__grid">
 
@@ -221,22 +217,6 @@
           </li>
 
         </ol>
-      </div>
-    </section>
-
-    <!-- ============================================
-         CHI SONO + ZONE SERVITE
-    ============================================= -->
-    <section class="chi-sono" id="chi-sono">
-      <div class="container chi-sono__inner">
-        <div class="chi-sono__content">
-          <h2 class="section-title section-title--left"><span>Chi sono</span></h2>
-          <p>Mi chiamo <strong>Mara</strong> e lavoro con piccole attività della <strong>Vallagarina</strong> — Brentonico, Mori, Rovereto, Ala e dintorni: negozi, artigiani, professionisti, estetiste. Persone che hanno bisogno del digitale ma non hanno tempo (o voglia) di impazzirci dietro.</p>
-          <p>Ci vediamo di persona se sei in zona, oppure ci organizziamo da remoto: quello che conta è risolvere il problema.</p>
-          <p>Il mio lavoro è semplificare. Parto da quello che ti serve davvero, lo configuro, e poi ti insegno a usarlo.</p>
-          <p class="chi-sono__evidenza">Non faccio le cose al posto tuo e sparisco. Ti spiego come funzionano, così puoi gestirle in autonomia.</p>
-          <p>Mi piace lavorare con ordine, chiarezza e pazienza. Se hai bisogno di qualcuno che parli la tua lingua e non quella dei tecnici, siamo già sulla buona strada.</p>
-        </div>
 
         <aside class="zone panel" id="zone" aria-labelledby="zone-title">
           <h2 class="zone__title" id="zone-title">Dove lavoro</h2>
@@ -256,6 +236,24 @@
             <span>Sei nel resto d'Italia? Nessun problema: ti seguo da remoto.</span>
           </p>
         </aside>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ============================================
+         CHI SONO
+    ============================================= -->
+    <section class="chi-sono" id="chi-sono">
+      <div class="container chi-sono__inner">
+        <div class="chi-sono__content">
+          <h2 class="section-title section-title--left"><span>Chi sono</span></h2>
+          <p>Mi chiamo <strong>Mara</strong> e lavoro con piccole attività della <strong>Vallagarina</strong> — Brentonico, Mori, Rovereto, Ala e dintorni: negozi, artigiani, professionisti, estetiste. Persone che hanno bisogno del digitale ma non hanno tempo (o voglia) di impazzirci dietro.</p>
+          <p>Ci vediamo di persona se sei in zona, oppure ci organizziamo da remoto: quello che conta è risolvere il problema.</p>
+          <p>Il mio lavoro è semplificare. Parto da quello che ti serve davvero, lo configuro, e poi ti insegno a usarlo.</p>
+          <p class="chi-sono__evidenza">Non faccio le cose al posto tuo e sparisco. Ti spiego come funzionano, così puoi gestirle in autonomia.</p>
+          <p>Mi piace lavorare con ordine, chiarezza e pazienza. Se hai bisogno di qualcuno che parli la tua lingua e non quella dei tecnici, siamo già sulla buona strada.</p>
+        </div>
       </div>
     </section>
 
@@ -332,7 +330,7 @@
       }, { passive: true });
 
       const animatedElements = document.querySelectorAll(
-        '.strip__panel, .card, .step, .chi-sono__content, .zone, .cta-finale__inner'
+        '.strip-wrap, .card, .step, .chi-sono__content, .zone, .cta-finale__inner'
       );
 
       if ('IntersectionObserver' in window) {

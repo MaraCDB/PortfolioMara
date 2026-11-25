@@ -479,6 +479,14 @@ section[id] {
   color: var(--ink-soft);
 }
 
+.card--band {
+  background-color: var(--sun-soft);
+}
+
+.card--band .card__text {
+  color: var(--ink);
+}
+
 .card__link {
   align-self: flex-start;
   margin-top: 0.75rem;
@@ -793,6 +801,10 @@ section[id] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .card--band {
+    grid-column: 1 / -1;
+  }
+
   .dock__label {
     display: inline;
   }
@@ -806,6 +818,29 @@ section[id] {
 
   :root {
     --section-padding: 3.25rem 0;
+  }
+
+  .card--band {
+    flex-direction: row;
+    align-items: center;
+    gap: 1.5rem;
+  }
+
+  .card--band .card__head {
+    flex: 0 0 auto;
+    margin-bottom: 0;
+  }
+
+  .card--band .card__text {
+    flex: 1 1 auto;
+    font-size: 1.05rem;
+  }
+
+  .card--band .card__link {
+    flex: 0 0 auto;
+    align-self: center;
+    margin-top: 0;
+    white-space: nowrap;
   }
 
   .header__toggle {

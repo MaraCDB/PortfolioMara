@@ -692,6 +692,18 @@ section[id] {
   font-weight: 700;
 }
 
+.footer__privacy {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-underline-offset: 3px;
+  scroll-margin-bottom: calc(var(--dock-height) + 1.5rem);
+}
+
 
 /* =============================================
    BARRA CONTATTI FISSA
